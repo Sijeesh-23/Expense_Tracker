@@ -1,0 +1,8 @@
+body { background: #f8f9fa; }
+.app-card { border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.summary-card .card-body { padding: 1rem; }
+.card-border-left { border-left: 6px solid; }
+.table-fixed { table-layout: fixed; word-wrap: break-word; }
+@media (max-width: 768px) {
+  .d-md-none-show { display: block !important; }
+}
